@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Headland+One&display=swap');
+
+
+.cards {
+    border: 1px solid black;
+}
+
+.cards {
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 0;
+    text-align: justify;
+}
+
+.container1 {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 320px);
+    grid-template-rows: repeat(2, 240px);
+    justify-content: center;
+    column-gap: 36px;
+    row-gap: 24px;
+}
+
+.cards {
+    background-color: #FFFFFF;
+    opacity: 0.7;
+    margin-top: 24px;
+}
+
+.sec1 {
+    background-image: url('../images/Rectangle\ 20.png');
+    height: 704px;
+}
+
+h2 {
+    text-align: center;
+    padding-top: 56px;
+}
+
+h1 {
+    font-family: "Headland One", serif;
+    font-size: 24px;
+    text-align: center;
+}
+
+img {
+    margin-left: 110px;
+}
+
+p {
+    text-align: center;
+    margin: 0;
+    font-size: 20px;
+}
+
+.quote-block {
+    text-align: center;
+    margin: 50px auto;
+}
+
+.quote {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: #1f4f6b;
+    text-transform: uppercase;
+    line-height: 1.2;
+    margin-bottom: 10px;
+
+}
+
+.author {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 14px;
+    color: #000;
+    margin: 0;
+}
+
+.logo {
+    max-width: 100px;
+    height: auto;
+    margin-top: 20px;
+    margin-left: -10px;
+}
+.container3{
+    max-width: 1440px;
+    margin: 0 auto;
+    width: 100%;
+}
+.footer-wrap{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 223px;
+    background: #2B4A61DE;
+    opacity: 0.87;
+    gap: 115px;
+}
+.line{
+    border: 2px solid #FFFFFF;
+    height: 153px;
+}
+.footer-text{
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 20px;
+    color: #FFFFFF;
+}
